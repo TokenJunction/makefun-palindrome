@@ -45,10 +45,10 @@ def main():
         n = F[d - 1] + int(half) - POW10[mid - 1]
         if half + half[:d - mid][::-1] <= s:
             n += 1
-        append(str(n))
+        append(b"%d" % n)
 
     with open(os.path.join(OUT_DIR, name[:-3] + ".out"), "wb") as f:
-        f.write(b"\n".join([x.encode() for x in res]))
+        f.write(b"\n".join(res))
         f.write(b"\n")
 
 
